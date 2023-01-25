@@ -1,0 +1,1 @@
+See the main README for general documentation.  The wiki will be used to document some supplementary information that may eventually be added to the repository.
